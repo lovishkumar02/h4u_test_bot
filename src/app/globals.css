@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8f1e6;
+  --foreground: #232b3d;
+
+  /* Hug4Yourself brand palette */
+  --color-cream: #f8f1e6;
+  --color-navy: #232b3d;
+  --color-terracotta: #d4795a;
+  --color-peach: #e8ae8c;
+  --color-clay: #8a5a44;
+  --color-heart: #c65d45;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-cream: var(--color-cream);
+  --color-navy: var(--color-navy);
+  --color-terracotta: var(--color-terracotta);
+  --color-peach: var(--color-peach);
+  --color-clay: var(--color-clay);
+  --color-heart: var(--color-heart);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 1.4s ease-in-out infinite;
+}
